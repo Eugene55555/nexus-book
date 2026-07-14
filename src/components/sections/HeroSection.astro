@@ -1,0 +1,58 @@
+---
+const pb = 'https://www.amazon.com/dp/B0H6V4X481';
+const hc = 'https://www.amazon.com/dp/B0H6VSF6S6';
+const pbImg = 'https://images-na.ssl-images-amazon.com/images/P/B0H6V4X481.01.LZZZZZZZ.jpg';
+const hcImg = 'https://images-na.ssl-images-amazon.com/images/P/B0H6VSF6S6.01.LZZZZZZZ.jpg';
+const dots = [
+  { c: 'bg-[#ff5f57]', t: 'In Stock' },
+  { c: 'bg-[#8b5cf6]', t: '27 CFR § 478.125' },
+  { c: 'bg-[#28c840]', t: '120 pages' },
+  { c: 'bg-[#ffbd2e]', t: 'ATF-ready' },
+];
+---
+
+<section class="relative overflow-hidden bg-[#08080f]">
+  <div class="glow glow-purple" style="width:480px;height:480px;top:-120px;left:-80px"></div>
+  <div class="glow glow-blue" style="width:420px;height:420px;top:40px;right:-100px"></div>
+
+  <div class="relative mx-auto grid max-w-[85rem] gap-8 px-4 py-16 pt-28 sm:px-6 md:grid-cols-2 md:items-center md:gap-10 lg:px-8 2xl:max-w-full">
+    <div>
+      <span class="inline-flex items-center gap-2 rounded-full border border-[#23233a] bg-[#16162a] px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-[#8b5cf6]">
+        <span class="h-2 w-2 rounded-full bg-[#8b5cf6]"></span> Compliance, automated
+      </span>
+      <h1 class="mt-4 block text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl lg:text-6xl lg:leading-[1.1]">
+        The ATF Walks In.<br />Your <span class="text-gradient">Bound Book</span> Better Be Ready.
+      </h1>
+      <p class="mt-4 text-lg leading-relaxed text-[#a0a0c0] lg:w-4/5">
+        The FFL Acquisition &amp; Disposition Book — a pre-formatted, ATF-compliant A&amp;D log ledger for dealers, gunsmiths &amp; manufacturers who don't gamble with their license.
+      </p>
+
+      <div class="mt-7 flex w-full flex-wrap gap-3">
+        <a class="inline-flex items-center justify-center rounded-xl btn-gradient px-6 py-3.5 font-extrabold" href={pb} target="_blank" rel="noopener">Buy Paperback — $13.99</a>
+        <a class="inline-flex items-center justify-center rounded-xl border-2 border-[#8b5cf6] px-6 py-3.5 font-extrabold text-white transition hover:bg-[#8b5cf6]/10" href={hc} target="_blank" rel="noopener">Hardcover — $20.99</a>
+      </div>
+
+      <div class="mt-8 flex flex-wrap gap-x-5 gap-y-2">
+        {dots.map((d) => (
+          <span class="inline-flex items-center gap-2 text-sm text-[#a0a0c0]">
+            <span class={`h-2.5 w-2.5 rounded-full ${d.c}`}></span>{d.t}
+          </span>
+        ))}
+      </div>
+    </div>
+
+    <div class="relative mx-auto flex w-full max-w-[360px] items-center justify-center">
+      <div class="glow glow-purple" style="width:320px;height:320px;inset:0;margin:auto"></div>
+      <div class="relative flex gap-3">
+        <div class="w-1/2 overflow-hidden rounded-2xl border border-[#23233a] bg-[#16162a] p-2 shadow-2xl shadow-[#8b5cf6]/20">
+          <img src={pbImg} alt="FFL Acquisition and Disposition Book — Paperback" style="width:100%;max-width:100%;display:block" class="rounded-lg" loading="eager" />
+          <p class="mt-2 text-center text-xs font-semibold text-[#a0a0c0]">Paperback · 120 pp</p>
+        </div>
+        <div class="w-1/2 overflow-hidden rounded-2xl border border-[#23233a] bg-[#16162a] p-2 shadow-2xl shadow-[#3b82f6]/20">
+          <img src={hcImg} alt="FFL Acquisition and Disposition Book — Hardcover" style="width:100%;max-width:100%;display:block" class="rounded-lg" loading="eager" />
+          <p class="mt-2 text-center text-xs font-semibold text-[#a0a0c0]">Hardcover · archive</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

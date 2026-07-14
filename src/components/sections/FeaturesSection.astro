@@ -1,0 +1,28 @@
+---
+const cards = [
+  { c: 'bg-[#8b5cf6]', t: 'Pre-formatted A&D', d: 'Acquisition and disposition columns laid out exactly the way inspectors expect to read them.' },
+  { c: 'bg-[#3b82f6]', t: 'Bound, not loose-leaf', d: 'A proper bound record — the format regulations call for, not a ring binder.' },
+  { c: 'bg-[#ff5f57]', t: 'Audit-proof', d: 'Every date, name, address and serial in its own field. No guessing what goes where.' },
+  { c: 'bg-[#ffbd2e]', t: 'No subscription', d: 'A low-cost physical log. No software, no monthly fee, no login to forget.' },
+  { c: 'bg-[#28c840]', t: 'In Stock now', d: 'Ships from Amazon — paperback for the counter, hardcover for the permanent file.' },
+  { c: 'bg-[#8b5cf6]', t: 'Plain-English reference', d: 'Key 27 CFR § 478.125 points noted in plain language, so the "why" is never a mystery.' },
+];
+---
+
+<section id="features" class="relative bg-[#08080f] py-14 lg:py-20">
+  <div class="mx-auto max-w-[85rem] px-4 sm:px-6 lg:px-8 2xl:max-w-full">
+    <div class="mb-10 max-w-2xl">
+      <p class="text-xs font-bold uppercase tracking-wider text-[#8b5cf6]">Why this book</p>
+      <h2 class="mt-2 text-2xl font-bold tracking-tight text-white md:text-3xl">Built for the Inspection, Not the Shelf</h2>
+    </div>
+    <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      {cards.map((c) => (
+        <div class="card-glow rounded-2xl p-6">
+          <span class={`mb-4 flex h-3 w-3 rounded-full ${c.c}`}></span>
+          <h3 class="text-lg font-bold text-white">{c.t}</h3>
+          <p class="mt-2 text-sm leading-relaxed text-[#a0a0c0]">{c.d}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

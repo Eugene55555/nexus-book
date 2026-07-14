@@ -1,0 +1,77 @@
+@import 'tailwindcss';
+
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+@theme {
+  --color-bg: #08080f;
+  --color-surface: #12121f;
+  --color-surface2: #16162a;
+  --color-border: #23233a;
+  --color-text: #f0f0ff;
+  --color-muted: #a0a0c0;
+  --color-primary: #8b5cf6;
+  --color-primary-2: #3b82f6;
+  --color-primary-soft: rgba(139, 92, 246, 0.12);
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  background-color: #08080f;
+}
+
+body {
+  font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+  background-color: #08080f;
+  color: #f0f0ff;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* nexusai glow spots */
+.glow {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(70px);
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.8;
+}
+.glow-purple {
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.45), rgba(0, 0, 0, 0) 70%);
+}
+.glow-blue {
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.38), rgba(0, 0, 0, 0) 70%);
+}
+
+/* gradient text */
+.text-gradient {
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* gradient button (as on nexusai CTA) */
+.btn-gradient {
+  background: linear-gradient(135deg, #a855f7, #6366f1);
+  color: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 10px 30px -8px rgba(168, 85, 247, 0.7);
+}
+.btn-gradient:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 40px -10px rgba(139, 92, 246, 0.75);
+}
+
+.card-glow {
+  background: var(--color-surface2);
+  border: 1px solid var(--color-border);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.card-glow:hover {
+  transform: translateY(-4px);
+  border-color: rgba(139, 92, 246, 0.5);
+  box-shadow: 0 20px 50px -20px rgba(139, 92, 246, 0.45);
+}
